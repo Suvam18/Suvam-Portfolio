@@ -286,21 +286,143 @@ document.addEventListener('DOMContentLoaded', () => {
       `;
     } else if (type === 'certificates') {
       html = `
-        <h3 class="modal-title"><i class="fa-solid fa-award"></i> Certificates & Achievements</h3>
-        <div class="modal-body">
-          <p>Recognized for technical excellence and continuous learning:</p>
-          <ul>
-            <li><strong>Google Gemini Student Ambassador 2026</strong> – Selected as Student Ambassador driving AI awareness & technical innovation.</li>
-            <li><strong>Frontend Web Development Professional</strong> – Certified in HTML, CSS & Advanced JS Frameworks.</li>
-            <li><strong>React & Modern UI Engineering</strong> – Specialized in Component Architecture & Responsive Web Apps.</li>
-            <li><strong>Full-Stack Web Application Mastery</strong> – Backend API integration & Database Management.</li>
-          </ul>
+        <h3 class="modal-title"><i class="fa-solid fa-award"></i> Verified Certificates & Achievements</h3>
+        <div class="modal-body cert-modal-wrapper">
+          
+          <!-- Interactive Nav Tabs -->
+          <div class="cert-tab-nav">
+            <button class="cert-tab-btn active" onclick="switchCertTab('doubleslash')">Doubleslash 4.0</button>
+            <button class="cert-tab-btn" onclick="switchCertTab('hackforge')">Hackforge 2026</button>
+            <button class="cert-tab-btn" onclick="switchCertTab('ecwoc')">Winter of Code (Rank 48)</button>
+            <button class="cert-tab-btn" onclick="switchCertTab('elitehack')">Elite Hack 1.0</button>
+            <button class="cert-tab-btn" onclick="switchCertTab('aayam')">AAYAM NIT Agartala</button>
+          </div>
+
+          <!-- Tab Content Containers -->
+          <div class="cert-tab-contents">
+            
+            <!-- Cert 1: Doubleslash -->
+            <div class="cert-panel active" id="cert-doubleslash">
+              <div class="cert-grid-view">
+                <div class="cert-img-box">
+                  <img src="assets/cert_doubleslash.jpg" alt="Doubleslash 4.0 Certificate" class="cert-preview-img" onclick="window.open('assets/cert_doubleslash.jpg', '_blank')" />
+                  <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Click image to open high-res</span>
+                </div>
+                <div class="cert-info-box">
+                  <span class="cert-badge-type">Certificate of Participation</span>
+                  <h4 class="cert-main-title">Doubleslash 4.0 (2026)</h4>
+                  <div class="cert-meta-row">
+                    <div class="cert-meta-item"><i class="fa-solid fa-building-columns"></i> <strong>Organization:</strong> IEEE Jadavpur University Student Branch & TRPGLOBAL</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-calendar-days"></i> <strong>Issue Date:</strong> April 2026</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-shield-halved"></i> <strong>Verification ID:</strong> <code class="code-badge">DOUBL-B63EJQ</code></div>
+                  </div>
+                  <p class="cert-detail-desc">Awarded to <strong>Suvam Chatterjee</strong> for actively participating in <strong>Doubleslash 4.0 2026</strong>, organized by IEEE JUSB in collaboration with IEEE Kolkata Section and industry partners.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cert 2: Hackforge -->
+            <div class="cert-panel" id="cert-hackforge">
+              <div class="cert-grid-view">
+                <div class="cert-img-box">
+                  <img src="assets/cert_hackforge.jpg" alt="Hackforge Certificate" class="cert-preview-img" onclick="window.open('assets/cert_hackforge.jpg', '_blank')" />
+                  <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Click image to open high-res</span>
+                </div>
+                <div class="cert-info-box">
+                  <span class="cert-badge-type cert-finalist">Finalist Award</span>
+                  <h4 class="cert-main-title">Hackforge 24-Hour Hackathon (SRIJAN 2026)</h4>
+                  <div class="cert-meta-row">
+                    <div class="cert-meta-item"><i class="fa-solid fa-building-columns"></i> <strong>Organization:</strong> CodeClub JUSL & Jadavpur University</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-calendar-days"></i> <strong>Issue Date:</strong> 04/04/2026 – 05/04/2026</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-users"></i> <strong>Team Name:</strong> Tech Homies</div>
+                  </div>
+                  <p class="cert-detail-desc">Certified that Suvam Chatterjee was a <strong>Finalist of Hackforge</strong>, a 24-hour national hackathon organized by CodeClub JUSL during SRIJAN 2026, the Annual Techno-Management Fest of Jadavpur University. Recognized for outstanding performance, creativity, and rapid problem-solving skills.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cert 3: ECWoC -->
+            <div class="cert-panel" id="cert-ecwoc">
+              <div class="cert-grid-view">
+                <div class="cert-img-box">
+                  <img src="assets/cert_ecwoc.jpg" alt="Winter of Code Certificate" class="cert-preview-img" onclick="window.open('assets/cert_ecwoc.jpg', '_blank')" />
+                  <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Click image to open high-res</span>
+                </div>
+                <div class="cert-info-box">
+                  <span class="cert-badge-type cert-excellence">Certificate of Excellence</span>
+                  <h4 class="cert-main-title">Elite Coders Winter of Code (ECWoC)</h4>
+                  <div class="cert-meta-row">
+                    <div class="cert-meta-item"><i class="fa-solid fa-building-columns"></i> <strong>Organization:</strong> Elite Coders (Partners: Odoo, Duality AI, Unstop)</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-trophy"></i> <strong>Achievement:</strong> <span class="rank-highlight">Rank 48</span> out of 5000+ Active Contributors</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-calendar-days"></i> <strong>Issue Date:</strong> Early 2026</div>
+                  </div>
+                  <p class="cert-detail-desc">Presented to <strong>Suvam Chatterjee</strong> in recognition of exceptional open-source contributions and securing <strong>Rank 48</strong> among 5000+ open-source developers during the Elite Coders Winter of Code initiative.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cert 4: Elite Hack -->
+            <div class="cert-panel" id="cert-elitehack">
+              <div class="cert-grid-view">
+                <div class="cert-img-box">
+                  <img src="assets/cert_elitehack.jpg" alt="Elite Hack 1.0 Certificate" class="cert-preview-img" onclick="window.open('assets/cert_elitehack.jpg', '_blank')" />
+                  <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Click image to open high-res</span>
+                </div>
+                <div class="cert-info-box">
+                  <span class="cert-badge-type cert-appreciation">Certificate of Appreciation</span>
+                  <h4 class="cert-main-title">Elite Hack 1.0 Hackathon</h4>
+                  <div class="cert-meta-row">
+                    <div class="cert-meta-item"><i class="fa-solid fa-building-columns"></i> <strong>Organization:</strong> Elite Coders (Partners: n8n, Duality AI, Mobbin)</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-calendar-days"></i> <strong>Issue Date:</strong> 2026</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-users"></i> <strong>Team Name:</strong> One Man Army (Finalist)</div>
+                  </div>
+                  <p class="cert-detail-desc">Presented to <strong>Suvam Chatterjee</strong> (Team One Man Army) for being a <strong>Finalist in Elite Hack 1.0</strong>, in recognition of outstanding developer skills, builder spirit, and technical execution during the national hackathon.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cert 5: AAYAM Fest -->
+            <div class="cert-panel" id="cert-aayam">
+              <div class="cert-grid-view">
+                <div class="cert-img-box">
+                  <img src="assets/cert_aayam.jpg" alt="AAYAM Fest Certificate" class="cert-preview-img" onclick="window.open('assets/cert_aayam.jpg', '_blank')" />
+                  <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Click image to open high-res</span>
+                </div>
+                <div class="cert-info-box">
+                  <span class="cert-badge-type">Certificate of Participation</span>
+                  <h4 class="cert-main-title">AAYAM Tech Fest 2026</h4>
+                  <div class="cert-meta-row">
+                    <div class="cert-meta-item"><i class="fa-solid fa-building-columns"></i> <strong>Organization:</strong> National Institute of Technology (NIT), Agartala</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-calendar-days"></i> <strong>Issue Date:</strong> 2026</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-users"></i> <strong>Team Name:</strong> Team Tech Homies (UIT Burdwan)</div>
+                  </div>
+                  <p class="cert-detail-desc">Certified that <strong>Suvam Chatterjee</strong> representing University Institute of Technology, Burdwan University (Team Tech Homies) qualified for and participated in the <strong>Final Round</strong> of AAYAM Tech Fest organized by NIT Agartala.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
         </div>
       `;
     }
 
     modalContent.innerHTML = html;
     modalOverlay.classList.add('active');
+  };
+
+  // Switch Certificate Tabs
+  window.switchCertTab = function (tabId) {
+    const allBtns = document.querySelectorAll('.cert-tab-btn');
+    const allPanels = document.querySelectorAll('.cert-panel');
+
+    allBtns.forEach(btn => btn.classList.remove('active'));
+    allPanels.forEach(panel => panel.classList.remove('active'));
+
+    const targetBtn = Array.from(allBtns).find(btn => btn.getAttribute('onclick').includes(tabId));
+    const targetPanel = document.getElementById(`cert-${tabId}`);
+
+    if (targetBtn) targetBtn.classList.add('active');
+    if (targetPanel) targetPanel.classList.add('active');
   };
 
   function closeModal() {
