@@ -289,13 +289,18 @@ document.addEventListener('DOMContentLoaded', () => {
         <h3 class="modal-title"><i class="fa-solid fa-award"></i> Verified Certificates & Achievements</h3>
         <div class="modal-body cert-modal-wrapper">
           
-          <!-- Interactive Nav Tabs -->
+          <!-- Interactive Nav Tabs (10 Certificates) -->
           <div class="cert-tab-nav">
             <button class="cert-tab-btn active" onclick="switchCertTab('doubleslash')">Doubleslash 4.0</button>
             <button class="cert-tab-btn" onclick="switchCertTab('hackforge')">Hackforge 2026</button>
             <button class="cert-tab-btn" onclick="switchCertTab('ecwoc')">Winter of Code (Rank 48)</button>
             <button class="cert-tab-btn" onclick="switchCertTab('elitehack')">Elite Hack 1.0</button>
             <button class="cert-tab-btn" onclick="switchCertTab('aayam')">AAYAM NIT Agartala</button>
+            <button class="cert-tab-btn" onclick="switchCertTab('iithyderabad')">IIT Hyderabad AI/ML</button>
+            <button class="cert-tab-btn" onclick="switchCertTab('hackarena')">Hackarena 2.0</button>
+            <button class="cert-tab-btn" onclick="switchCertTab('metacode')">MetaCode IITKGP</button>
+            <button class="cert-tab-btn" onclick="switchCertTab('iiscbangalore')">ArtPark IISc</button>
+            <button class="cert-tab-btn" onclick="switchCertTab('hackerrank')">Republic of Code</button>
           </div>
 
           <!-- Tab Content Containers -->
@@ -305,8 +310,8 @@ document.addEventListener('DOMContentLoaded', () => {
             <div class="cert-panel active" id="cert-doubleslash">
               <div class="cert-grid-view">
                 <div class="cert-img-box">
-                  <img src="assets/cert_doubleslash.jpg" alt="Doubleslash 4.0 Certificate" class="cert-preview-img" onclick="window.open('assets/cert_doubleslash.jpg', '_blank')" />
-                  <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Click image to open high-res</span>
+                  <img src="assets/cert_doubleslash.jpg" alt="Doubleslash 4.0 Certificate" class="cert-preview-img" onclick="openLightboxImage('assets/cert_doubleslash.jpg', 'Doubleslash 4.0 2026 Certificate')" />
+                  <span class="zoom-hint"><i class="fa-solid fa-expand"></i> Click image to open high-res preview</span>
                 </div>
                 <div class="cert-info-box">
                   <span class="cert-badge-type">Certificate of Participation</span>
@@ -325,8 +330,8 @@ document.addEventListener('DOMContentLoaded', () => {
             <div class="cert-panel" id="cert-hackforge">
               <div class="cert-grid-view">
                 <div class="cert-img-box">
-                  <img src="assets/cert_hackforge.jpg" alt="Hackforge Certificate" class="cert-preview-img" onclick="window.open('assets/cert_hackforge.jpg', '_blank')" />
-                  <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Click image to open high-res</span>
+                  <img src="assets/cert_hackforge.jpg" alt="Hackforge Certificate" class="cert-preview-img" onclick="openLightboxImage('assets/cert_hackforge.jpg', 'Hackforge SRIJAN 2026 Certificate')" />
+                  <span class="zoom-hint"><i class="fa-solid fa-expand"></i> Click image to open high-res preview</span>
                 </div>
                 <div class="cert-info-box">
                   <span class="cert-badge-type cert-finalist">Finalist Award</span>
@@ -345,8 +350,8 @@ document.addEventListener('DOMContentLoaded', () => {
             <div class="cert-panel" id="cert-ecwoc">
               <div class="cert-grid-view">
                 <div class="cert-img-box">
-                  <img src="assets/cert_ecwoc.jpg" alt="Winter of Code Certificate" class="cert-preview-img" onclick="window.open('assets/cert_ecwoc.jpg', '_blank')" />
-                  <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Click image to open high-res</span>
+                  <img src="assets/cert_ecwoc.jpg" alt="Winter of Code Certificate" class="cert-preview-img" onclick="openLightboxImage('assets/cert_ecwoc.jpg', 'Elite Coders Winter of Code Certificate')" />
+                  <span class="zoom-hint"><i class="fa-solid fa-expand"></i> Click image to open high-res preview</span>
                 </div>
                 <div class="cert-info-box">
                   <span class="cert-badge-type cert-excellence">Certificate of Excellence</span>
@@ -365,8 +370,8 @@ document.addEventListener('DOMContentLoaded', () => {
             <div class="cert-panel" id="cert-elitehack">
               <div class="cert-grid-view">
                 <div class="cert-img-box">
-                  <img src="assets/cert_elitehack.jpg" alt="Elite Hack 1.0 Certificate" class="cert-preview-img" onclick="window.open('assets/cert_elitehack.jpg', '_blank')" />
-                  <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Click image to open high-res</span>
+                  <img src="assets/cert_elitehack.jpg" alt="Elite Hack 1.0 Certificate" class="cert-preview-img" onclick="openLightboxImage('assets/cert_elitehack.jpg', 'Elite Hack 1.0 Certificate')" />
+                  <span class="zoom-hint"><i class="fa-solid fa-expand"></i> Click image to open high-res preview</span>
                 </div>
                 <div class="cert-info-box">
                   <span class="cert-badge-type cert-appreciation">Certificate of Appreciation</span>
@@ -385,8 +390,8 @@ document.addEventListener('DOMContentLoaded', () => {
             <div class="cert-panel" id="cert-aayam">
               <div class="cert-grid-view">
                 <div class="cert-img-box">
-                  <img src="assets/cert_aayam.jpg" alt="AAYAM Fest Certificate" class="cert-preview-img" onclick="window.open('assets/cert_aayam.jpg', '_blank')" />
-                  <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Click image to open high-res</span>
+                  <img src="assets/cert_aayam.jpg" alt="AAYAM Fest Certificate" class="cert-preview-img" onclick="openLightboxImage('assets/cert_aayam.jpg', 'AAYAM Tech Fest NIT Agartala Certificate')" />
+                  <span class="zoom-hint"><i class="fa-solid fa-expand"></i> Click image to open high-res preview</span>
                 </div>
                 <div class="cert-info-box">
                   <span class="cert-badge-type">Certificate of Participation</span>
@@ -401,6 +406,103 @@ document.addEventListener('DOMContentLoaded', () => {
               </div>
             </div>
 
+            <!-- Cert 6: IIT Hyderabad AI/ML -->
+            <div class="cert-panel" id="cert-iithyderabad">
+              <div class="cert-grid-view">
+                <div class="cert-img-box">
+                  <img src="assets/cert_iithyderabad.jpg" alt="IIT Hyderabad Certificate" class="cert-preview-img" onclick="openLightboxImage('assets/cert_iithyderabad.jpg', 'National AI/ML Hackathon IIT Hyderabad Certificate')" />
+                  <span class="zoom-hint"><i class="fa-solid fa-expand"></i> Click image to open high-res preview</span>
+                </div>
+                <div class="cert-info-box">
+                  <span class="cert-badge-type">Certificate of Participation</span>
+                  <h4 class="cert-main-title">National AI/ML Hackathon (YUVAAN 2026)</h4>
+                  <div class="cert-meta-row">
+                    <div class="cert-meta-item"><i class="fa-solid fa-building-columns"></i> <strong>Organization:</strong> Indian Institute of Technology (IIT), Hyderabad & Vivriti Capital (Unstop)</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-calendar-days"></i> <strong>Issue Date:</strong> 2026</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-users"></i> <strong>Team Name:</strong> Team ONEPIECE (UIT Burdwan)</div>
+                  </div>
+                  <p class="cert-detail-desc">Certified that <strong>Suvam Chatterjee</strong> from University Institute of Technology, Burdwan University (Team ONEPIECE) participated in the <strong>National AI/ML Hackathon</strong> by Vivriti Capital of YUVAAN, organized by IIT Hyderabad.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cert 7: Hackarena 2.0 -->
+            <div class="cert-panel" id="cert-hackarena">
+              <div class="cert-grid-view">
+                <div class="cert-img-box">
+                  <img src="assets/cert_hackarena.jpg" alt="Hackarena 2.0 Certificate" class="cert-preview-img" onclick="openLightboxImage('assets/cert_hackarena.jpg', 'Hackarena 2.0 Zonals Certificate')" />
+                  <span class="zoom-hint"><i class="fa-solid fa-expand"></i> Click image to open high-res preview</span>
+                </div>
+                <div class="cert-info-box">
+                  <span class="cert-badge-type">Certificate of Participation</span>
+                  <h4 class="cert-main-title">Hackarena 2.0 Zonals Round</h4>
+                  <div class="cert-meta-row">
+                    <div class="cert-meta-item"><i class="fa-solid fa-building-columns"></i> <strong>Organization:</strong> Ignite Room</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-calendar-days"></i> <strong>Issue Date:</strong> 2026</div>
+                  </div>
+                  <p class="cert-detail-desc">Awarded to <strong>Suvam Chatterjee</strong> for active participation in the <strong>Hackarena 2.0 Zonals Round</strong>. Recognized for innovative problem solving, efforts, and positive impact made throughout the event.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cert 8: MetaCode IITKGP -->
+            <div class="cert-panel" id="cert-metacode">
+              <div class="cert-grid-view">
+                <div class="cert-img-box">
+                  <img src="assets/cert_metacode.jpg" alt="MetaCode COMPOSIT IIT Kharagpur Certificate" class="cert-preview-img" onclick="openLightboxImage('assets/cert_metacode.jpg', 'MetaCode COMPOSIT 31st Ed IIT Kharagpur Certificate')" />
+                  <span class="zoom-hint"><i class="fa-solid fa-expand"></i> Click image to open high-res preview</span>
+                </div>
+                <div class="cert-info-box">
+                  <span class="cert-badge-type">Certificate of Participation</span>
+                  <h4 class="cert-main-title">MetaCode | COMPOSIT 31st Edition</h4>
+                  <div class="cert-meta-row">
+                    <div class="cert-meta-item"><i class="fa-solid fa-building-columns"></i> <strong>Organization:</strong> Society of Metallurgical Engineers, IIT Kharagpur</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-calendar-days"></i> <strong>Issue Date:</strong> 2026</div>
+                  </div>
+                  <p class="cert-detail-desc">Certified that <strong>Suvam Chatterjee</strong> participated in <strong>MetaCode</strong> during the <strong>COMPOSIT 31st Edition</strong>, organized by the Society of Metallurgical Engineers at Indian Institute of Technology (IIT), Kharagpur.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cert 9: ArtPark IISc -->
+            <div class="cert-panel" id="cert-iiscbangalore">
+              <div class="cert-grid-view">
+                <div class="cert-img-box">
+                  <img src="assets/cert_iiscbangalore.jpg" alt="ArtPark IISc Certificate" class="cert-preview-img" onclick="openLightboxImage('assets/cert_iiscbangalore.jpg', 'ArtPark CodeForge IISc Bangalore Certificate')" />
+                  <span class="zoom-hint"><i class="fa-solid fa-expand"></i> Click image to open high-res preview</span>
+                </div>
+                <div class="cert-info-box">
+                  <span class="cert-badge-type">Certificate of Participation</span>
+                  <h4 class="cert-main-title">ArtPark CodeForge Hackathon</h4>
+                  <div class="cert-meta-row">
+                    <div class="cert-meta-item"><i class="fa-solid fa-building-columns"></i> <strong>Organization:</strong> Indian Institute of Science (IISc), Bangalore & Unstop</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-calendar-days"></i> <strong>Issue Date:</strong> 2026</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-users"></i> <strong>Team Name:</strong> Tech Homies</div>
+                  </div>
+                  <p class="cert-detail-desc">Certified that <strong>Suvam Chatterjee</strong> (Team Tech Homies) participated in the <strong>Build & Submit - Prototype Development Round</strong> of the ArtPark CodeForge Hackathon organized by IISc Bangalore.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cert 10: Republic of Code -->
+            <div class="cert-panel" id="cert-hackerrank">
+              <div class="cert-grid-view">
+                <div class="cert-img-box">
+                  <img src="assets/cert_hackerrank.jpg" alt="Republic of Code HackerRank Certificate" class="cert-preview-img" onclick="openLightboxImage('assets/cert_hackerrank.jpg', 'Republic of Code HackerRank Certificate')" />
+                  <span class="zoom-hint"><i class="fa-solid fa-expand"></i> Click image to open high-res preview</span>
+                </div>
+                <div class="cert-info-box">
+                  <span class="cert-badge-type">Certificate of Participation</span>
+                  <h4 class="cert-main-title">Republic of Code: The Challenge</h4>
+                  <div class="cert-meta-row">
+                    <div class="cert-meta-item"><i class="fa-solid fa-building-columns"></i> <strong>Organization:</strong> Coding Junction & HackerRank</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-calendar-days"></i> <strong>Issue Date:</strong> February 27, 2026</div>
+                  </div>
+                  <p class="cert-detail-desc">Certified that <strong>Suvam Chatterjee</strong> successfully participated in the coding contest <strong>'Republic of Code: The Challenge'</strong>, organized by Coding Junction in collaboration with HackerRank.</p>
+                </div>
+              </div>
+            </div>
+
           </div>
         </div>
       `;
@@ -409,6 +511,40 @@ document.addEventListener('DOMContentLoaded', () => {
     modalContent.innerHTML = html;
     modalOverlay.classList.add('active');
   };
+
+  // Lightbox Viewer Functions
+  const lightboxOverlay = document.getElementById('lightboxOverlay');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxCaption = document.getElementById('lightboxCaption');
+  const lightboxCloseBtn = document.getElementById('lightboxCloseBtn');
+  const lightboxBackBtn = document.getElementById('lightboxBackBtn');
+
+  window.openLightboxImage = function (src, caption) {
+    if (!lightboxOverlay || !lightboxImg) return;
+    lightboxImg.src = src;
+    if (lightboxCaption) lightboxCaption.textContent = caption || '';
+    lightboxOverlay.classList.add('active');
+  };
+
+  window.closeLightboxImage = function () {
+    if (lightboxOverlay) {
+      lightboxOverlay.classList.remove('active');
+    }
+  };
+
+  if (lightboxCloseBtn) lightboxCloseBtn.addEventListener('click', closeLightboxImage);
+  if (lightboxBackBtn) lightboxBackBtn.addEventListener('click', closeLightboxImage);
+  if (lightboxOverlay) {
+    lightboxOverlay.addEventListener('click', (e) => {
+      if (e.target === lightboxOverlay || e.target.classList.contains('lightbox-content')) {
+        closeLightboxImage();
+      }
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeLightboxImage();
+  });
 
   // Switch Certificate Tabs
   window.switchCertTab = function (tabId) {
