@@ -43,6 +43,36 @@ document.addEventListener('DOMContentLoaded', () => {
     typeEffect();
   }
 
+  // Light / Dark Mode Toggle Setup (Default: Dark Mode)
+  const themeToggleBtn = document.getElementById('themeToggle');
+  const currentTheme = localStorage.getItem('portfolio-theme') || 'dark';
+
+  document.documentElement.setAttribute('data-theme', currentTheme);
+  updateThemeIcon(currentTheme);
+
+  if (themeToggleBtn) {
+    themeToggleBtn.addEventListener('click', () => {
+      let activeTheme = document.documentElement.getAttribute('data-theme');
+      let newTheme = activeTheme === 'light' ? 'dark' : 'light';
+
+      document.documentElement.setAttribute('data-theme', newTheme);
+      localStorage.setItem('portfolio-theme', newTheme);
+      updateThemeIcon(newTheme);
+    });
+  }
+
+  function updateThemeIcon(theme) {
+    if (!themeToggleBtn) return;
+    const icon = themeToggleBtn.querySelector('i');
+    if (theme === 'light') {
+      icon.className = 'fa-solid fa-moon';
+      themeToggleBtn.setAttribute('title', 'Switch to Dark Mode');
+    } else {
+      icon.className = 'fa-solid fa-sun';
+      themeToggleBtn.setAttribute('title', 'Switch to Light Mode');
+    }
+  }
+
   // Navbar Active Link on Scroll
   const sections = document.querySelectorAll('section');
   const navLinks = document.querySelectorAll('.nav-link');

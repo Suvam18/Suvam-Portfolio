@@ -11,13 +11,29 @@
   --bg-dark: #121316;
   --bg-gradient: linear-gradient(180deg, #181a1e 0%, #25282e 50%, #17181c 100%);
   --nav-bg: rgba(20, 21, 24, 0.88);
-  --card-bg: rgba(30, 32, 38, 0.7);
+  --card-bg: rgba(30, 32, 38, 0.75);
   --text-main: #f3f4f6;
   --text-muted: #9ca3af;
-  --accent-color: #ffffff;
-  --accent-glow: rgba(255, 255, 255, 0.15);
-  --border-color: rgba(255, 255, 255, 0.1);
+  --text-heading: #ffffff;
+  --border-color: rgba(255, 255, 255, 0.12);
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --input-bg: rgba(18, 19, 22, 0.8);
+  --modal-bg: #1f2127;
   --transition: all 0.3s ease;
+}
+
+[data-theme="light"] {
+  --bg-dark: #f8fafc;
+  --bg-gradient: linear-gradient(180deg, #ffffff 0%, #f1f5f9 50%, #e2e8f0 100%);
+  --nav-bg: rgba(255, 255, 255, 0.88);
+  --card-bg: rgba(255, 255, 255, 0.85);
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --text-heading: #0f172a;
+  --border-color: rgba(0, 0, 0, 0.08);
+  --shadow-color: rgba(0, 0, 0, 0.08);
+  --input-bg: #ffffff;
+  --modal-bg: #ffffff;
 }
 
 body {
@@ -55,14 +71,14 @@ ul {
   font-size: 2.5rem;
   font-family: 'Outfit', sans-serif;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--text-heading);
   letter-spacing: 0.5px;
 }
 
 .title-underline {
   width: 70px;
   height: 3px;
-  background: #6b7280;
+  background: #3b82f6;
   margin: 0.75rem auto 3.5rem auto;
   border-radius: 2px;
 }
@@ -88,7 +104,7 @@ ul {
   padding: 0.6rem 1.8rem;
   border-radius: 50px;
   border: 1px solid var(--border-color);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 10px 30px var(--shadow-color);
 }
 
 .logo {
@@ -96,11 +112,11 @@ ul {
   font-weight: 700;
   font-size: 1.35rem;
   letter-spacing: -0.5px;
-  color: #ffffff;
+  color: var(--text-heading);
 }
 
 .logo .dot {
-  color: #9ca3af;
+  color: #3b82f6;
 }
 
 .nav-links {
@@ -118,7 +134,7 @@ ul {
 
 .nav-link:hover,
 .nav-link.active {
-  color: #ffffff;
+  color: var(--text-heading);
 }
 
 .nav-link.active::after {
@@ -128,7 +144,7 @@ ul {
   left: 0;
   width: 100%;
   height: 2px;
-  background: #ffffff;
+  background: #3b82f6;
   border-radius: 2px;
 }
 
@@ -138,15 +154,25 @@ ul {
   gap: 1rem;
 }
 
-.social-icon {
-  font-size: 1.1rem;
-  color: var(--text-muted);
+.theme-toggle-btn {
+  background: rgba(125, 125, 125, 0.12);
+  border: 1px solid var(--border-color);
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  color: var(--text-heading);
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   transition: var(--transition);
 }
 
-.social-icon:hover {
-  color: #ffffff;
-  transform: translateY(-2px);
+.theme-toggle-btn:hover {
+  background: var(--text-heading);
+  color: var(--bg-dark);
+  transform: rotate(25deg) scale(1.08);
 }
 
 .mobile-toggle {
@@ -188,7 +214,7 @@ ul {
 
 .greeting-badge {
   font-size: 1.15rem;
-  color: #9ca3af;
+  color: var(--text-muted);
   font-weight: 500;
   letter-spacing: 0.5px;
   margin-bottom: 0.5rem;
@@ -198,7 +224,7 @@ ul {
   font-size: clamp(2.8rem, 5.2vw, 4.5rem);
   font-family: 'Outfit', sans-serif;
   font-weight: 800;
-  color: #ffffff;
+  color: var(--text-heading);
   line-height: 1.1;
   margin-bottom: 0.75rem;
 }
@@ -212,19 +238,19 @@ ul {
 }
 
 .main-heading .name-white {
-  color: #ffffff;
+  color: var(--text-heading);
 }
 
 .dynamic-subtitle {
   font-size: clamp(1.4rem, 2.4vw, 2.2rem);
   font-family: 'Outfit', sans-serif;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--text-heading);
   margin-bottom: 1.25rem;
 }
 
 .typewriter {
-  color: #f3f4f6;
+  color: var(--text-heading);
 }
 
 .typing-cursor {
@@ -241,7 +267,7 @@ ul {
 .hero-bio {
   font-size: 1.05rem;
   line-height: 1.75;
-  color: #9ca3af;
+  color: var(--text-muted);
   max-width: 580px;
   margin-bottom: 2.25rem;
 }
@@ -256,22 +282,22 @@ ul {
   height: 48px;
   border-radius: 50%;
   border: 1px solid var(--border-color);
-  background: rgba(30, 32, 38, 0.75);
+  background: var(--card-bg);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #ffffff;
+  color: var(--text-heading);
   font-size: 1.15rem;
   transition: var(--transition);
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 4px 15px var(--shadow-color);
 }
 
 .social-circle:hover {
-  background: #ffffff;
-  color: #111827;
-  border-color: #ffffff;
+  background: var(--text-heading);
+  color: var(--bg-dark);
+  border-color: var(--text-heading);
   transform: translateY(-4px);
-  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.3);
 }
 
 /* Right Hero Image Wrapper */
