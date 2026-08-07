@@ -1,6 +1,48 @@
 // Wait for DOM Content to Load
 document.addEventListener('DOMContentLoaded', () => {
 
+  // Typewriter Animation Effect
+  const typewriterElement = document.getElementById('typewriterText');
+  if (typewriterElement) {
+    const roles = [
+      "Frontend Developer",
+      "UI/UX Designer",
+      "Full Stack Developer",
+      "React Specialist"
+    ];
+    let roleIndex = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+    let typeSpeed = 100;
+
+    function typeEffect() {
+      const currentRole = roles[roleIndex];
+      
+      if (isDeleting) {
+        typewriterElement.textContent = currentRole.substring(0, charIndex - 1);
+        charIndex--;
+        typeSpeed = 50;
+      } else {
+        typewriterElement.textContent = currentRole.substring(0, charIndex + 1);
+        charIndex++;
+        typeSpeed = 120;
+      }
+
+      if (!isDeleting && charIndex === currentRole.length) {
+        isDeleting = true;
+        typeSpeed = 1800; // Pause at full text
+      } else if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        roleIndex = (roleIndex + 1) % roles.length;
+        typeSpeed = 400; // Pause before typing next role
+      }
+
+      setTimeout(typeEffect, typeSpeed);
+    }
+
+    typeEffect();
+  }
+
   // Navbar Active Link on Scroll
   const sections = document.querySelectorAll('section');
   const navLinks = document.querySelectorAll('.nav-link');
