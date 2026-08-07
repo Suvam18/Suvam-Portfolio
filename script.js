@@ -5,10 +5,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const typewriterElement = document.getElementById('typewriterText');
   if (typewriterElement) {
     const roles = [
-      "a frontend developer",
-      "a backend developer",
-      "a full stack developer",
-      "an ui/ux designer"
+      "A Frontend Developer",
+      "A Backend Developer",
+      "A Full Stack Developer",
+      "An UI/UX Designer"
     ];
     let roleIndex = 0;
     let charIndex = 0;
