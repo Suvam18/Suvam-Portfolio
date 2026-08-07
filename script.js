@@ -190,7 +190,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <!-- College -->
               <div class="timeline-item">
                 <span class="timeline-dot"></span>
-                <span class="timeline-date">2023 – 2027</span>
+                <span class="timeline-date">2024 – 2028</span>
                 <h5 class="timeline-title">Bachelor of Engineering in Information Technology (B.E.)</h5>
                 <h6 class="timeline-company">University Institute of Technology, The University of Burdwan &bull; <span class="cgpa-badge">CGPA - 8.5</span></h6>
                 <p class="timeline-text">Pursuing a B.E. in Information Technology with an outstanding 8.5 CGPA, gaining in-depth practical experience in software development, web engineering, algorithms, data structures, and computer networks through academic projects and teamwork.</p>
