@@ -140,40 +140,157 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!modalOverlay || !modalContent) return;
 
     let html = '';
-    if (type === 'whoim') {
+    if (type === 'whoim' || type === 'resume') {
       html = `
-        <h3 class="modal-title">Who I Am</h3>
-        <div class="modal-body">
-          <p>I am <strong>Suvam Chatterjee</strong>, a dedicated Frontend & Full-Stack Developer driven by passion for modern UI aesthetics, interactive design, and reliable software engineering.</p>
-          <br>
-          <p>Key Highlights:</p>
-          <ul>
-            <li>Expertise in HTML5, CSS3, JavaScript (ES6+), React, and Tailwind CSS.</li>
-            <li>Hands-on experience in backend integration with Python, Node.js, & SQL.</li>
-            <li>Proficient with UI/UX prototyping tools like Figma & Sketch.</li>
-            <li>Passionate about performance optimization, responsive layouts, and modern dark UI design systems.</li>
-          </ul>
-        </div>
-      `;
-    } else if (type === 'resume') {
-      html = `
-        <h3 class="modal-title">My Resume</h3>
-        <div class="modal-body">
-          <p>Download or inspect Suvam Chatterjee's complete professional resume outlining technical expertise, project experience, and academic background.</p>
-          <br>
-          <div style="text-align: center; margin-top: 1.5rem;">
-            <a href="#" onclick="alert('Resume download initiated for Suvam Chatterjee!'); return false;" class="submit-btn" style="display: inline-block;">
-              <i class="fa-solid fa-download"></i> Download Resume PDF
-            </a>
+        <h3 class="modal-title"><i class="fa-solid fa-user-gear"></i> Who I Am & Resume Summary</h3>
+        <div class="modal-body resume-modal-container">
+          
+          <!-- Work Experience Section -->
+          <div class="resume-card-box">
+            <h4 class="resume-box-title"><i class="fa-solid fa-briefcase"></i> Work Experience</h4>
+            <p class="resume-box-subtitle">Here is a summary of my work experience, showcasing my professional growth and contributions in various roles.</p>
+            
+            <div class="timeline">
+              <!-- Item 1: Google Gemini Ambassador -->
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <span class="timeline-date">Apr 2026 – Sep 2026</span>
+                <h5 class="timeline-title">Google Gemini Student Ambassador 2026</h5>
+                <h6 class="timeline-company">Google</h6>
+                <p class="timeline-text">Represented Google Gemini on campus, driving awareness and technical adoption of AI tools, Gemini APIs, and agentic coding workflows.</p>
+                <ul class="timeline-bullets">
+                  <li>Organized developer workshops and technical sessions on AI-assisted full stack web development.</li>
+                  <li>Built and demonstrated AI-driven prototype web applications using modern frontend frameworks and Google Gemini APIs.</li>
+                  <li>Mentored student developers on AI integration, prompt engineering, and modern web architecture.</li>
+                </ul>
+              </div>
+
+              <!-- Item 2: ShadowFox Intern -->
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <span class="timeline-date">Aug 1, 2026 – Sep 1, 2026 (1 Month)</span>
+                <h5 class="timeline-title">Web Developer Intern</h5>
+                <h6 class="timeline-company">ShadowFox</h6>
+                <p class="timeline-text">Worked as a Web Developer Intern, contributing to the design and development of scalable, user-centric web interfaces using modern frontend technologies.</p>
+                <ul class="timeline-bullets">
+                  <li>Designed scalable, user-centric interfaces and responsive layouts using HTML, CSS, JavaScript, and React.</li>
+                  <li>Developed interactive web components ensuring seamless cross-browser compatibility and optimal loading performance.</li>
+                  <li>Collaborated closely with development teams to deliver clean, production-ready frontend code.</li>
+                </ul>
+              </div>
+            </div>
           </div>
+
+          <!-- Education Section -->
+          <div class="resume-card-box">
+            <h4 class="resume-box-title"><i class="fa-solid fa-graduation-cap"></i> My Education</h4>
+            <p class="resume-box-subtitle">Below is an overview of my educational background, highlighting my academic achievements and learning journey.</p>
+            
+            <div class="timeline">
+              <!-- College -->
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <span class="timeline-date">2023 – 2027</span>
+                <h5 class="timeline-title">Bachelor of Engineering in Information Technology (B.E.)</h5>
+                <h6 class="timeline-company">University Institute of Technology, The University of Burdwan &bull; <span class="cgpa-badge">CGPA - 8.5</span></h6>
+                <p class="timeline-text">Pursuing a B.E. in Information Technology with an outstanding 8.5 CGPA, gaining in-depth practical experience in software development, web engineering, algorithms, data structures, and computer networks through academic projects and teamwork.</p>
+              </div>
+
+              <!-- School -->
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <span class="timeline-date">Class 12 (Higher Secondary)</span>
+                <h5 class="timeline-title">Higher Secondary (Class 12)</h5>
+                <h6 class="timeline-company">New Andul H.C. School</h6>
+                <p class="timeline-text">Completed Higher Secondary education with a focus on science and mathematics, building a solid base in analytical reasoning, problem solving, and computer science fundamentals.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skills Circle Grid -->
+          <div class="resume-card-box">
+            <h4 class="resume-box-title"><i class="fa-solid fa-chart-pie"></i> Skill Proficiency</h4>
+            
+            <div class="skills-circle-grid">
+              <!-- Frontend -->
+              <div class="skill-cat-card">
+                <h5>Frontend</h5>
+                <div class="circle-group">
+                  <div class="circle-item"><div class="circle-progress" style="--percent: 90;"><span>90%</span></div><p>HTML</p></div>
+                  <div class="circle-item"><div class="circle-progress" style="--percent: 85;"><span>85%</span></div><p>CSS</p></div>
+                  <div class="circle-item"><div class="circle-progress" style="--percent: 80;"><span>80%</span></div><p>JS</p></div>
+                  <div class="circle-item"><div class="circle-progress" style="--percent: 75;"><span>75%</span></div><p>React</p></div>
+                </div>
+              </div>
+
+              <!-- Backend -->
+              <div class="skill-cat-card">
+                <h5>Backend</h5>
+                <div class="circle-group">
+                  <div class="circle-item"><div class="circle-progress" style="--percent: 70;"><span>70%</span></div><p>Node</p></div>
+                  <div class="circle-item"><div class="circle-progress" style="--percent: 65;"><span>65%</span></div><p>MySQL</p></div>
+                </div>
+              </div>
+
+              <!-- Tools -->
+              <div class="skill-cat-card">
+                <h5>Tools</h5>
+                <div class="circle-group">
+                  <div class="circle-item"><div class="circle-progress" style="--percent: 85;"><span>85%</span></div><p>Git</p></div>
+                  <div class="circle-item"><div class="circle-progress" style="--percent: 90;"><span>90%</span></div><p>VS Code</p></div>
+                </div>
+              </div>
+
+              <!-- Programming -->
+              <div class="skill-cat-card">
+                <h5>Programming</h5>
+                <div class="circle-group">
+                  <div class="circle-item"><div class="circle-progress" style="--percent: 75;"><span>75%</span></div><p>Java</p></div>
+                  <div class="circle-item"><div class="circle-progress" style="--percent: 70;"><span>70%</span></div><p>Python</p></div>
+                  <div class="circle-item"><div class="circle-progress" style="--percent: 65;"><span>65%</span></div><p>C</p></div>
+                  <div class="circle-item"><div class="circle-progress" style="--percent: 70;"><span>70%</span></div><p>C++</p></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Languages Known Section -->
+          <div class="resume-card-box">
+            <h4 class="resume-box-title"><i class="fa-solid fa-language"></i> Languages Known</h4>
+            <div class="languages-grid">
+              <div class="lang-card">
+                <div class="lang-header">
+                  <span class="lang-name">English</span>
+                  <span class="lang-level">Professional Working</span>
+                </div>
+                <div class="lang-bar"><div class="lang-fill" style="width: 90%;"></div></div>
+              </div>
+              <div class="lang-card">
+                <div class="lang-header">
+                  <span class="lang-name">Hindi</span>
+                  <span class="lang-level">Fluent</span>
+                </div>
+                <div class="lang-bar"><div class="lang-fill" style="width: 95%;"></div></div>
+              </div>
+              <div class="lang-card">
+                <div class="lang-header">
+                  <span class="lang-name">Bengali</span>
+                  <span class="lang-level">Native</span>
+                </div>
+                <div class="lang-bar"><div class="lang-fill" style="width: 100%;"></div></div>
+              </div>
+            </div>
+          </div>
+
         </div>
       `;
     } else if (type === 'certificates') {
       html = `
-        <h3 class="modal-title">Certificates & Achievements</h3>
+        <h3 class="modal-title"><i class="fa-solid fa-award"></i> Certificates & Achievements</h3>
         <div class="modal-body">
           <p>Recognized for technical excellence and continuous learning:</p>
           <ul>
+            <li><strong>Google Gemini Student Ambassador 2026</strong> – Selected as Student Ambassador driving AI awareness & technical innovation.</li>
             <li><strong>Frontend Web Development Professional</strong> – Certified in HTML, CSS & Advanced JS Frameworks.</li>
             <li><strong>React & Modern UI Engineering</strong> – Specialized in Component Architecture & Responsive Web Apps.</li>
             <li><strong>Full-Stack Web Application Mastery</strong> – Backend API integration & Database Management.</li>
