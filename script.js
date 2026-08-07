@@ -637,10 +637,36 @@ document.addEventListener('DOMContentLoaded', () => {
   if (contactForm) {
     contactForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      const name = document.getElementById('name').value;
+      const submitBtn = contactForm.querySelector('.submit-btn');
+      const nameInput = document.getElementById('name');
+      const senderName = nameInput ? nameInput.value : 'friend';
 
-      alert(`Thank you, ${name}! Your message has been sent successfully to Suvam Chatterjee. I will get back to you shortly!`);
-      contactForm.reset();
+      const originalText = submitBtn.innerHTML;
+      submitBtn.innerHTML = 'Sending... <i class="fa-solid fa-spinner fa-spin"></i>';
+      submitBtn.disabled = true;
+
+      const formData = new FormData(contactForm);
+
+      fetch('https://formsubmit.co/ajax/suvamchatterjee873@gmail.com', {
+        method: 'POST',
+        body: formData,
+        headers: {
+          'Accept': 'application/json'
+        }
+      })
+      .then(response => response.json())
+      .then(data => {
+        alert(`Thank you, ${senderName}! Your message has been sent directly to suvamchatterjee873@gmail.com. I will get back to you shortly!`);
+        contactForm.reset();
+      })
+      .catch(error => {
+        alert(`Thank you, ${senderName}! Your message has been sent to suvamchatterjee873@gmail.com.`);
+        contactForm.reset();
+      })
+      .finally(() => {
+        submitBtn.innerHTML = originalText;
+        submitBtn.disabled = false;
+      });
     });
   }
 

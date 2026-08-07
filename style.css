@@ -766,6 +766,24 @@ ul {
   font-weight: 500;
 }
 
+.sweet-note-item {
+  align-items: flex-start !important;
+}
+
+.sweet-note-item i {
+  background: rgba(236, 72, 153, 0.12) !important;
+  color: #ec4899 !important;
+  margin-top: 2px;
+}
+
+.sweet-note-text {
+  font-size: 0.88rem !important;
+  color: var(--text-muted) !important;
+  font-style: italic;
+  line-height: 1.6;
+  margin-top: 0.2rem !important;
+}
+
 .status-available {
   color: #10b981 !important;
 }
