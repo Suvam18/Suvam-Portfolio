@@ -1315,6 +1315,28 @@ ul {
   color: var(--text-muted);
 }
 
+.cert-verify-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: linear-gradient(135deg, #c05621, #dd6b20);
+  color: #ffffff !important;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 0.65rem 1.35rem;
+  border-radius: 30px;
+  width: fit-content;
+  box-shadow: 0 4px 15px rgba(221, 107, 32, 0.35);
+  transition: var(--transition);
+  margin-top: 0.5rem;
+}
+
+.cert-verify-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(221, 107, 32, 0.5);
+  background: linear-gradient(135deg, #dd6b20, #ea580c);
+}
+
 /* Fullscreen Lightbox Image Viewer */
 .lightbox-overlay {
   position: fixed;

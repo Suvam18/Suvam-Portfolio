@@ -289,14 +289,17 @@ document.addEventListener('DOMContentLoaded', () => {
         <h3 class="modal-title"><i class="fa-solid fa-award"></i> Verified Certificates & Achievements</h3>
         <div class="modal-body cert-modal-wrapper">
           
-          <!-- Interactive Nav Tabs (10 Certificates) -->
+            <!-- Interactive Nav Tabs (13 Certificates) -->
           <div class="cert-tab-nav">
             <button class="cert-tab-btn active" onclick="switchCertTab('doubleslash')">Doubleslash 4.0</button>
             <button class="cert-tab-btn" onclick="switchCertTab('hackforge')">Hackforge 2026</button>
             <button class="cert-tab-btn" onclick="switchCertTab('ecwoc')">Winter of Code (Rank 48)</button>
+            <button class="cert-tab-btn" onclick="switchCertTab('oracle_ai')">Oracle AI Certified</button>
             <button class="cert-tab-btn" onclick="switchCertTab('elitehack')">Elite Hack 1.0</button>
             <button class="cert-tab-btn" onclick="switchCertTab('aayam')">AAYAM NIT Agartala</button>
             <button class="cert-tab-btn" onclick="switchCertTab('iithyderabad')">IIT Hyderabad AI/ML</button>
+            <button class="cert-tab-btn" onclick="switchCertTab('nitdurgapur')">NIT Durgapur Codefest</button>
+            <button class="cert-tab-btn" onclick="switchCertTab('hackodisha')">HackOdisha 5.0</button>
             <button class="cert-tab-btn" onclick="switchCertTab('hackarena')">Hackarena 2.0</button>
             <button class="cert-tab-btn" onclick="switchCertTab('metacode')">MetaCode IITKGP</button>
             <button class="cert-tab-btn" onclick="switchCertTab('iiscbangalore')">ArtPark IISc</button>
@@ -499,6 +502,68 @@ document.addEventListener('DOMContentLoaded', () => {
                     <div class="cert-meta-item"><i class="fa-solid fa-calendar-days"></i> <strong>Issue Date:</strong> February 27, 2026</div>
                   </div>
                   <p class="cert-detail-desc">Certified that <strong>Suvam Chatterjee</strong> successfully participated in the coding contest <strong>'Republic of Code: The Challenge'</strong>, organized by Coding Junction in collaboration with HackerRank.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cert 11: Codefest NIT Durgapur -->
+            <div class="cert-panel" id="cert-nitdurgapur">
+              <div class="cert-grid-view">
+                <div class="cert-img-box">
+                  <img src="assets/cert_nitdurgapur.jpg" alt="NIT Durgapur Codefest Certificate" class="cert-preview-img" onclick="openLightboxImage('assets/cert_nitdurgapur.jpg', 'Codefest Nationwide Coding Hackathon NIT Durgapur Certificate')" />
+                  <span class="zoom-hint"><i class="fa-solid fa-expand"></i> Click image to open high-res preview</span>
+                </div>
+                <div class="cert-info-box">
+                  <span class="cert-badge-type">Certificate of Participation</span>
+                  <h4 class="cert-main-title">Codefest – Nationwide Coding Hackathon (2026)</h4>
+                  <div class="cert-meta-row">
+                    <div class="cert-meta-item"><i class="fa-solid fa-building-columns"></i> <strong>Organization:</strong> National Institute of Technology (NIT), Durgapur & Unstop</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-calendar-days"></i> <strong>Issue Date:</strong> 2026</div>
+                  </div>
+                  <p class="cert-detail-desc">Certified that <strong>Suvam Chatterjee</strong> from University Institute of Technology, Burdwan University participated in <strong>Codefest – Nationwide Coding Hackathon (2026)</strong> organized by NIT Durgapur.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cert 12: HackOdisha 5.0 -->
+            <div class="cert-panel" id="cert-hackodisha">
+              <div class="cert-grid-view">
+                <div class="cert-img-box">
+                  <img src="assets/cert_hackodisha.jpg" alt="HackOdisha 5.0 Certificate" class="cert-preview-img" onclick="openLightboxImage('assets/cert_hackodisha.jpg', 'HackOdisha 5.0 Certificate')" />
+                  <span class="zoom-hint"><i class="fa-solid fa-expand"></i> Click image to open high-res preview</span>
+                </div>
+                <div class="cert-info-box">
+                  <span class="cert-badge-type">Certificate of Participation</span>
+                  <h4 class="cert-main-title">HackOdisha 5.0</h4>
+                  <div class="cert-meta-row">
+                    <div class="cert-meta-item"><i class="fa-solid fa-building-columns"></i> <strong>Organization:</strong> WebViz & HackOdisha Community</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-calendar-days"></i> <strong>Issue Date:</strong> September 6th – 7th, 2025</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-shield-halved"></i> <strong>Verification URL:</strong> <code class="code-badge">givemycertificate.com/v/7b4f1f50</code></div>
+                  </div>
+                  <p class="cert-detail-desc">Presented to <strong>Suvam Chatterjee</strong> for actively participating in <strong>HackOdisha 5.0</strong>, a major regional hackathon bringing together top developers and innovators.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cert 13: Oracle Cloud AI Foundations -->
+            <div class="cert-panel" id="cert-oracle_ai">
+              <div class="cert-grid-view">
+                <div class="cert-img-box">
+                  <img src="assets/cert_oracle_ai.jpg" alt="Oracle Certified AI Foundations Certificate" class="cert-preview-img" onclick="openLightboxImage('assets/cert_oracle_ai.jpg', 'Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate')" />
+                  <span class="zoom-hint"><i class="fa-solid fa-expand"></i> Click image to open high-res preview</span>
+                </div>
+                <div class="cert-info-box">
+                  <span class="cert-badge-type cert-excellence">Official Oracle Certification</span>
+                  <h4 class="cert-main-title">Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate</h4>
+                  <div class="cert-meta-row">
+                    <div class="cert-meta-item"><i class="fa-solid fa-building-columns"></i> <strong>Issuer:</strong> Oracle Corporation</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-calendar-days"></i> <strong>Issue Date:</strong> 19 October 2025</div>
+                    <div class="cert-meta-item"><i class="fa-solid fa-certificate"></i> <strong>Certification Level:</strong> Foundations Associate (AI)</div>
+                  </div>
+                  <p class="cert-detail-desc">Official certification badge awarded to <strong>Suvam Chatterjee</strong> by <strong>Oracle</strong> demonstrating core knowledge of Artificial Intelligence, Machine Learning fundamentals, and Oracle Cloud Infrastructure (OCI) AI services.</p>
+                  <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=6648A128E9377E8B0472EAF55359C0CB3322B4598942EE4238F2C862BABF06C5" target="_blank" rel="noopener noreferrer" class="cert-verify-btn">
+                    <i class="fa-solid fa-shield-check"></i> Verify Official Oracle Badge <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
                 </div>
               </div>
             </div>
