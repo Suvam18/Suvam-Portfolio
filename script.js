@@ -644,12 +644,15 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Live Demo Button click alert
+  // Live Demo Button click handler
   const demoButtons = document.querySelectorAll('.demo-btn');
   demoButtons.forEach(btn => {
     btn.addEventListener('click', (e) => {
-      e.preventDefault();
-      alert('Live Demo preview for Suvam Chatterjee project launching soon!');
+      const href = btn.getAttribute('href');
+      if (!href || href === '#') {
+        e.preventDefault();
+        alert('Live Demo preview for Suvam Chatterjee project launching soon!');
+      }
     });
   });
 
