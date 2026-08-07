@@ -8,25 +8,27 @@
 }
 
 :root {
-  --bg-dark: #121316;
-  --bg-gradient: linear-gradient(180deg, #181a1e 0%, #25282e 50%, #17181c 100%);
-  --nav-bg: rgba(20, 21, 24, 0.88);
-  --card-bg: rgba(30, 32, 38, 0.75);
+  --bg-dark: #101114;
+  --bg-gradient: radial-gradient(circle at 50% 20%, #242730 0%, #15171c 45%, #0f1013 100%);
+  --ambient-glow: radial-gradient(ellipse 75% 55% at 50% 45%, rgba(190, 202, 220, 0.18) 0%, rgba(190, 202, 220, 0.05) 50%, rgba(15, 16, 19, 0) 75%);
+  --nav-bg: rgba(18, 19, 22, 0.88);
+  --card-bg: rgba(28, 30, 36, 0.75);
   --text-main: #f3f4f6;
   --text-muted: #9ca3af;
   --text-heading: #ffffff;
   --border-color: rgba(255, 255, 255, 0.12);
-  --shadow-color: rgba(0, 0, 0, 0.5);
+  --shadow-color: rgba(0, 0, 0, 0.6);
   --input-bg: rgba(18, 19, 22, 0.8);
-  --modal-bg: #1f2127;
+  --modal-bg: #1a1c22;
   --transition: all 0.3s ease;
 }
 
 [data-theme="light"] {
   --bg-dark: #f8fafc;
   --bg-gradient: linear-gradient(180deg, #ffffff 0%, #f1f5f9 50%, #e2e8f0 100%);
+  --ambient-glow: radial-gradient(ellipse 75% 55% at 50% 45%, rgba(59, 130, 246, 0.14) 0%, rgba(248, 250, 252, 0) 75%);
   --nav-bg: rgba(255, 255, 255, 0.88);
-  --card-bg: rgba(255, 255, 255, 0.85);
+  --card-bg: rgba(255, 255, 255, 0.88);
   --text-main: #1e293b;
   --text-muted: #64748b;
   --text-heading: #0f172a;
@@ -39,6 +41,7 @@
 body {
   background: var(--bg-dark);
   background-image: var(--bg-gradient);
+  background-attachment: fixed;
   color: var(--text-main);
   min-height: 100vh;
   overflow-x: hidden;
@@ -58,12 +61,30 @@ ul {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 2rem;
+  position: relative;
+  z-index: 2;
 }
 
 /* Section Common */
 .section {
-  padding: 6rem 0;
+  padding: 6.5rem 0;
   position: relative;
+  overflow: hidden;
+}
+
+.section::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  max-width: 1100px;
+  height: 85%;
+  background: var(--ambient-glow);
+  filter: blur(40px);
+  pointer-events: none;
+  z-index: 1;
 }
 
 .section-title {
@@ -73,6 +94,8 @@ ul {
   font-weight: 700;
   color: var(--text-heading);
   letter-spacing: 0.5px;
+  position: relative;
+  z-index: 2;
 }
 
 .title-underline {
